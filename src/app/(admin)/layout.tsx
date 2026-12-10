@@ -47,6 +47,9 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
         <div className="flex min-w-0 flex-1 flex-col">
           <Topbar onMenuClick={() => setMobileNavOpen(true)} />
           <main className="flex-1 p-4 md:p-6">{children}</main>
+          <footer className="px-4 pb-4 text-center text-xs text-brand-black/40 md:px-6">
+            Built by NSD Technologies
+          </footer>
         </div>
       </div>
     </NavigationHistoryProvider>

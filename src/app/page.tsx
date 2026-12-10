@@ -70,7 +70,7 @@ export default function LoginPage() {
   }
 
   return (
-    <div className="flex min-h-screen items-center justify-center bg-brand-cream px-6">
+    <div className="relative flex min-h-screen items-center justify-center bg-brand-cream px-6 py-14">
       <div className="w-full max-w-sm rounded-2xl border border-brand-black/10 bg-brand-white p-8 shadow-sm">
         <div className="flex flex-col items-center text-center">
           <Logo variant="compact" />
@@ -123,6 +123,9 @@ export default function LoginPage() {
           </button>
         </form>
       </div>
+      <p className="absolute inset-x-0 bottom-4 text-center text-xs text-brand-black/40">
+        Built by NSD Technologies
+      </p>
     </div>
   );
 }
